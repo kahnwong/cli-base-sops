@@ -212,6 +212,8 @@ github.com/huaweicloud/huaweicloud-sdk-go-v3 v0.1.229 h1:KF7WY/AEn8IHa6aaz43fI/q
 github.com/huaweicloud/huaweicloud-sdk-go-v3 v0.1.229/go.mod h1:qBahEQ0OPyvifR8C0mI87Kh1mhJHzmo/TRfBtQMA0gE=
 github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99 h1:mq1HzzCnyEFfRksmJo4N2jOMx8N4quoQwPrLpBNX468=
 github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99/go.mod h1:8gzSHN4nadQB7YIcM+EGyfDpvUGbN8uTzFGt8sGY6H4=
+github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc h1:2Ag2qUkThhlY5U740u4bOkLhJrgBURjCb2S4sIsAwL4=
+github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc/go.mod h1:8gzSHN4nadQB7YIcM+EGyfDpvUGbN8uTzFGt8sGY6H4=
 github.com/keybase/go-keychain v0.0.1 h1:way+bWYa6lDppZoZcgMbYsvC7GxljxrskdNInRtuthU=
 github.com/keybase/go-keychain v0.0.1/go.mod h1:PdEILRW3i9D8JcdM+FmY6RwkHGnhHxXwkPPMeUgOK1k=
 github.com/klauspost/compress v1.13.6/go.mod h1:/3/Vjq9QcHkK5uEr5lBEmyoZ1iFhe47etQ6QUkpK6sk=
