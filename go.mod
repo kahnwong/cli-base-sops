@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/getsops/sops/v3 v3.13.3
-	github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99
+	github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc
 	gopkg.in/yaml.v3 v3.0.1
 )
 
